@@ -1,13 +1,9 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/augusto-plugins/.github/main/profile/logo-dark.png">
-  <img src="https://raw.githubusercontent.com/augusto-plugins/.github/main/profile/logo-light.png" alt="Augusto, Your AI Activation Partner" height="56" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/augusto-plugins/.github/main/profile/banner-dark.png">
+  <img src="https://raw.githubusercontent.com/augusto-plugins/.github/main/profile/banner-light.png" alt="Augusto Plugins. Free Claude plugins, open to everyone." width="100%" />
 </picture>
-
-<br /><br />
-
-**Free Claude plugins from Augusto Digital, open to everyone.**
 
 </div>
 
