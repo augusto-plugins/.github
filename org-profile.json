@@ -12,14 +12,23 @@
       "homepage": "https://github.com/augusto-plugins",
       "topics": []
     },
-    "personal-second-brain": {
-      "description": "Build your own second brain and put it to work, with Claude. A free plugin marketplace from Augusto Digital, open to everyone.",
+    "marketplace": {
+      "description": "Augusto's Claude plugin marketplace. Add it once to install any Augusto plugin.",
       "homepage": "https://augusto.digital",
       "topics": [
         "claude",
         "claude-code",
         "claude-plugins",
-        "plugin-marketplace",
+        "plugin-marketplace"
+      ]
+    },
+    "personal-second-brain": {
+      "description": "Build your own second brain and put it to work, with Claude. A free plugin from Augusto Digital, open to everyone.",
+      "homepage": "https://augusto.digital",
+      "topics": [
+        "claude",
+        "claude-code",
+        "claude-plugins",
         "second-brain",
         "personal-knowledge-management"
       ]
