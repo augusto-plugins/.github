@@ -2,7 +2,7 @@
 
 This repository holds the public organization profile for
 [github.com/augusto-plugins](https://github.com/augusto-plugins), where Augusto
-Digital shares its Claude plugins privately with clients.
+Digital shares its free Claude plugins with everyone.
 
 | What | Where |
 |---|---|
@@ -20,10 +20,10 @@ applies them.
 | Field | Value |
 |---|---|
 | Display name | Augusto Plugins |
-| Description | Claude plugins from Augusto Digital, shared privately with our clients. Access is by invitation. |
+| Description | Claude plugins from Augusto Digital, free and open to everyone. |
 | Website | https://augusto.digital |
 | Location | Grand Rapids, MI |
-| Email | contact@augustodigital.com |
+| Email | support@augustodigital.com |
 
 To apply, an org owner runs the following from a machine with an authenticated
 [GitHub CLI](https://cli.github.com):
