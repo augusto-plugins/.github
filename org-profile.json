@@ -1,10 +1,10 @@
 {
   "login": "augusto-plugins",
   "name": "Augusto Plugins",
-  "description": "Claude plugins from Augusto Digital, shared privately with our clients. Access is by invitation.",
+  "description": "Claude plugins from Augusto Digital, free and open to everyone.",
   "blog": "https://augusto.digital",
   "location": "Grand Rapids, MI",
-  "email": "contact@augustodigital.com",
+  "email": "support@augustodigital.com",
   "twitter_username": null,
   "repositories": {
     ".github": {
@@ -13,7 +13,7 @@
       "topics": []
     },
     "personal-second-brain": {
-      "description": "Build your own second brain and put it to work, with Claude. A private plugin marketplace from Augusto Digital for invited clients.",
+      "description": "Build your own second brain and put it to work, with Claude. A free plugin marketplace from Augusto Digital, open to everyone.",
       "homepage": "https://augusto.digital",
       "topics": [
         "claude",
