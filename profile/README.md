@@ -30,6 +30,8 @@ You need Claude on a paid plan: Pro, Max, Team or Enterprise. Plugins are not av
 /plugin install personal-second-brain@augusto
 ```
 
+**Prefer your own marketplace?** To control which versions you run, or to offer the plugins to your whole company, make a private copy of `augusto-plugins/marketplace` (import it on GitHub and choose **Private**, since a fork of a public repository cannot be private), or add a plugin's entry to a marketplace you already run. The [marketplace README](https://github.com/augusto-plugins/marketplace#prefer-your-own-marketplace) has the steps.
+
 Each plugin's README has the full steps and your first day.
 
 ## License
