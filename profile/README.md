@@ -32,6 +32,8 @@ You need Claude on a paid plan: Pro, Max, Team or Enterprise. Plugins are not av
 
 Each plugin's README has the full steps and your first day.
 
+**Prefer your own marketplace?** Make a private copy of `augusto-plugins/marketplace`, or add a plugin to a marketplace you already run. That way you choose when new versions reach you, or your Claude admin can offer the plugins to your whole company. The steps are in the [marketplace README](https://github.com/augusto-plugins/marketplace#prefer-your-own-marketplace).
+
 ## License
 
 Each plugin carries its own license in its repository. Personal Second Brain is MIT licensed. The Augusto name and logo are trademarks of Augusto Digital LLC and are not covered by the license.
