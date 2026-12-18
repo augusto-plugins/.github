@@ -11,6 +11,10 @@
 
 We build plugins that put AI to work for your people. They are free, public and MIT licensed. Add our marketplace to Claude once, and every Augusto plugin is one click away, with new versions coming to you through Claude, not through another download.
 
+## Not sure where to start?
+
+Take the short quiz at [augusto.digital/start](https://augusto.digital/start/) and find the best first place to put AI to work for your people.
+
 ## Plugins
 
 ### [Personal Second Brain](https://github.com/augusto-plugins/personal-second-brain)
