@@ -34,6 +34,12 @@ You need Claude on a paid plan: Pro, Max, Team or Enterprise. Plugins are not av
 
 Each plugin's README has the full steps and your first day.
 
+## Go deeper with AI activation
+
+Plugins are one way to put AI to work. Augusto helps mid-market companies put AI to work for their people. See where it would help your team most.
+
+<a href="https://augusto.digital/start/"><img src="https://raw.githubusercontent.com/augusto-plugins/.github/main/profile/btn-assessment.png" alt="Get Your AI Assessment" height="56" /></a>
+
 ## License
 
 Each plugin carries its own license in its repository. Personal Second Brain is MIT licensed. The Augusto name and logo are trademarks of Augusto Digital LLC and are not covered by the license.
