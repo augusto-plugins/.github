@@ -21,7 +21,7 @@ Build your own second brain and put it to work, with Claude. A morning brief, an
 
 You need Claude on a paid plan: Pro, Max, Team or Enterprise. Plugins are not available on the free plan.
 
-**In the Claude desktop app:** open **Customize**, then **Plugins**, then **Add**, then **Add marketplace**, then **Add from a repository**. Enter `augusto-plugins/marketplace`, leave **Sync automatically** on, click **Sync**, then click **Add** next to the plugin you want.
+**In the Claude desktop app:** go to **Plugins**, then **Add**, then **Add marketplace**, then **Add from a repository**. Enter `augusto-plugins/marketplace`, leave **Sync automatically** on, click **Sync**, then click **Add** next to the plugin you want.
 
 **In Claude Code:**
 
