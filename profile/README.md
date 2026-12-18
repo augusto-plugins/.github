@@ -25,7 +25,7 @@ Build your own second brain and put it to work, with Claude. A morning brief, an
 
 You need Claude on a paid plan: Pro, Max, Team or Enterprise. Plugins are not available on the free plan.
 
-**In the Claude desktop app:** open **Customize**, then **Plugins**, then **Add**, then **Add marketplace**, then **Add from a repository**. Enter `augusto-plugins/marketplace`, leave **Sync automatically** on, click **Sync**, then click **Add** next to the plugin you want.
+**In the Claude desktop app:** go to **Plugins**, then **Add**, then **Add marketplace**, then **Add from a repository**. Enter `augusto-plugins/marketplace`, leave **Sync automatically** on, click **Sync**, then click **Add** next to the plugin you want.
 
 **In Claude Code:**
 
@@ -37,6 +37,12 @@ You need Claude on a paid plan: Pro, Max, Team or Enterprise. Plugins are not av
 **Prefer your own marketplace?** To control which versions you run, or to offer the plugins to your whole company, make a private copy of `augusto-plugins/marketplace` (import it on GitHub and choose **Private**, since a fork of a public repository cannot be private), or add a plugin's entry to a marketplace you already run. The [marketplace README](https://github.com/augusto-plugins/marketplace#prefer-your-own-marketplace) has the steps.
 
 Each plugin's README has the full steps and your first day.
+
+## Go deeper with AI activation
+
+Plugins are one way to put AI to work. Augusto helps mid-market companies put AI to work for their people. See where it would help your team most.
+
+<a href="https://augusto.digital/start/"><img src="https://raw.githubusercontent.com/augusto-plugins/.github/main/profile/btn-assessment.png" alt="Get Your AI Assessment" height="56" /></a>
 
 ## License
 
